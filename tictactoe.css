@@ -1,0 +1,60 @@
+body {
+    background: url("./img/img/background.jpg") no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+hr {
+    width: 500px;
+    height: 2px;
+    background-color: skyblue;
+    border: 0;
+}
+
+#game-board {
+    width: 450px;
+    height: 450px;
+    margin: 0 auto;
+
+    background-color: #4ebadb;
+    color: white;
+    border: 8px solid #6cc5e0;
+    border-radius: 10px;
+
+    cursor: pointer;
+    display: grid;
+    grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+}
+
+.game-cell {
+    border: 6px solid #d1e3e9;
+    border-radius: 2px;
+    font-size: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.winning-game-cell {
+    background-color: white;
+    color: skyblue;
+}
+
+#game-restart-button {
+    height: 50px;
+    width: 150px;
+    border: 5px solid skyblue;
+    border-radius: 5px;
+    background-color: #6cc5e0;
+    color: white;
+    font-size: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+#game-restart-button:hover {
+    background-color: #4ebadb;
+}
